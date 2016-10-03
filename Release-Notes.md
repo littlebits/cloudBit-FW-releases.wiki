@@ -1,6 +1,6 @@
 ####Read-Only File System (1.0.160805a)
 
-This is the v3_3 hardware release image
+This is the r3_3 hardware release image
 
 Featuring:
 - New kernel (4.4.x)
