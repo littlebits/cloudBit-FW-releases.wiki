@@ -1,4 +1,4 @@
-####Read-Only File System (1.0.160805a)
+#### Read-Only File System (1.0.160805a)
 
 This is the r3_3 hardware release image
 
@@ -9,9 +9,9 @@ Featuring:
 
 v1_0 designates that that image is to be used on EEPROM-less hardware with original (v3_3) LED pins.
 
-===========================
+***
 
-####UX Improvement (1.0.150603a)
+#### UX Improvement (1.0.150603a)
 
 This release adds user experience improvements.
 
